@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="28" viewBox="0 0 920 28" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="ridge-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="14%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="86%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="ridge-mask">
+      <rect x="0" y="0" width="920" height="28" fill="url(#ridge-fade)"/>
+    </mask>
+  </defs>
+  <g mask="url(#ridge-mask)">
+    <rect x="0" y="4" width="920" height="10" fill="#4c4f69" fill-opacity="0.0000"/>
+    <rect x="0" y="14" width="920" height="10" fill="#4c4f69" fill-opacity="0.0460"/>
+    <line x1="0" y1="14" x2="920" y2="14" stroke="#9ca0b0" stroke-width="1" stroke-opacity="0.58" stroke-dasharray="6 2 1 2"/>
+  </g>
+</svg>

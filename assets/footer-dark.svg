@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="128" viewBox="0 0 920 128" role="img" aria-label="Charles Hsu — Beijing UTC+8 — Seal 枢 (Chenhao Zhang)">
+  <title>Charles Hsu colophon &amp; seal 枢</title>
+
+  <!-- Live status dot (the single accent green) -->
+  <circle cx="11" cy="77" r="3.2" fill="#a6e3a1"/>
+  <text x="22" y="81" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12" fill="#a6adc8">Beijing<tspan dx="6" fill="#6c7086">·</tspan><tspan dx="6">UTC+8</tspan></text>
+
+  <!-- Seal credit & double-outline 枢 glyph -->
+  <text x="822.0" y="81" text-anchor="end" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="11.5" fill="#a6adc8">Chenhao Zhang</text>
+  <path d="M862.77 29.22L859.52 33.96L859.52 21.23L860.57 20.97L861.23 20.58L861.60 20.06L861.77 19.42L852.72 18.55L852.72 33.96L844.17 33.96L844.67 35.71L851.91 35.71L850.49 42.80L848.52 49.76L847.33 53.10L845.98 56.30L844.47 59.33L842.80 62.16L843.61 62.85L846.22 60.30L848.61 57.60L850.78 54.75L852.72 51.74L852.72 77.33L854.09 77.33L856.02 77.07L857.77 76.46L859.03 75.72L859.52 75.08L859.52 42.13L860.59 44.23L861.51 46.51L862.18 48.85L862.52 51.12L863.37 51.75L864.23 52.08L865.04 52.15L865.79 51.98L866.44 51.59L866.98 51.02L867.36 50.27L867.57 49.39L867.57 48.41L867.35 47.33L866.86 46.19L866.08 45.02L864.98 43.84L863.55 42.68L861.73 41.56L859.52 40.51L859.52 35.71L866.82 35.71L867.42 35.65L867.88 35.46L867.88 70.78L866.85 71.56L866.01 72.40L872.81 76.52L874.93 73.08L901.08 73.08L902.21 72.84L902.60 72.53L902.83 72.09L896.34 66.47L892.78 71.34L874.50 71.34L874.50 27.28L899.96 27.28L901.06 27.04L901.42 26.73L901.64 26.28L895.34 20.79L891.84 25.47L875.31 25.47L867.88 21.92L867.88 34.08ZM877.06 33.27L876.18 33.77L880.71 40.12L882.97 43.64L885.11 47.31L883.03 52.71L880.63 57.94L877.90 62.89L874.81 67.41L875.56 67.97L879.20 64.60L882.47 60.90L885.39 56.95L887.98 52.80L890.27 58.47L891.12 61.21L891.72 63.85L892.76 64.56L893.74 64.96L894.63 65.05L895.44 64.86L896.12 64.40L896.68 63.69L897.09 62.75L897.34 61.58L897.40 60.21L897.27 58.65L896.92 56.92L896.33 55.03L895.50 53.00L894.41 50.85L893.03 48.60L891.35 46.25L894.17 39.40L896.34 32.96L897.41 32.91L898.15 32.67L898.60 32.28L898.83 31.78L889.79 29.22L888.62 35.07L886.98 41.39L882.51 37.35Z" fill="none" stroke="#cdd6f4" stroke-width="1.15" stroke-linejoin="round"/>
+
+  <!-- Bottom rule & signature -->
+  <line x1="8" y1="94" x2="912" y2="94" stroke="#6c7086" stroke-width="1" stroke-opacity="0.55"/>
+  <text x="8" y="114" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="11.5" fill="#a6adc8">© 2026 Charles Hsu<tspan dx="7" fill="#6c7086">|</tspan><tspan dx="7">made between the lab and the browser</tspan></text>
+  <text x="912" y="114" text-anchor="end" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="11.5" fill="#74c7ec">www.krahsu.top</text>
+</svg>
