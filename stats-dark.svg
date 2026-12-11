@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="248" viewBox="0 0 920 248" role="img" aria-label="GitHub activity snapshot and top languages for KraHsu">
+  <title>GitHub Activity &amp; Languages — @KraHsu</title>
+
+  <!-- Section micro-index & timestamp -->
+  <text x="8" y="14" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="11.5" fill="#a6adc8">github<tspan dx="6" fill="#6c7086">·</tspan><tspan dx="6">telemetry</tspan></text>
+  <text x="912" y="14" text-anchor="end" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="11" fill="#6c7086">@KraHsu · updated 2026-12-11</text>
+
+  <!-- Academic three-line table: top heavy rule (2.5px) -->
+  <line x1="8" y1="24" x2="912" y2="24" stroke="#cdd6f4" stroke-width="2.5"/>
+
+  <!-- Column headers -->
+  <text x="8" y="46" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" fill="#cdd6f4">Activity</text>
+  <text x="432" y="46" text-anchor="end" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="11" fill="#6c7086">public profile</text>
+
+  <text x="482" y="46" font-family="'Noto Serif', Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" fill="#cdd6f4">Top Languages</text>
+  <text x="912" y="46" text-anchor="end" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="11" fill="#6c7086">by bytes · own repos</text>
+
+  <!-- Booktabs midrule (1.5px) -->
+  <line x1="8" y1="56" x2="912" y2="56" stroke="#cdd6f4" stroke-width="1.5"/>
+
+  <!-- Dashed centre divider -->
+  <line x1="456" y1="64" x2="456" y2="216" stroke="#6c7086" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="3 4"/>
+
+  <!-- Left column: metrics -->
+  <circle cx="11.5" cy="78.0" r="2.6" fill="#a6e3a1"/><text x="22.0" y="82.0" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12" fill="#a6adc8">contributions (1y)</text>
+  <text x="432" y="82.0" text-anchor="end" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12.5" font-weight="600" fill="#cdd6f4">3,686</text>
+  <line x1="8" y1="93.5" x2="432" y2="93.5" stroke="#6c7086" stroke-width="1" stroke-opacity="0.32"/>
+  <text x="8.0" y="112.0" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12" fill="#a6adc8">total stars</text>
+  <text x="432" y="112.0" text-anchor="end" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12.5" font-weight="600" fill="#cdd6f4">63</text>
+  <line x1="8" y1="123.5" x2="432" y2="123.5" stroke="#6c7086" stroke-width="1" stroke-opacity="0.32"/>
+  <text x="8.0" y="142.0" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12" fill="#a6adc8">pull requests</text>
+  <text x="432" y="142.0" text-anchor="end" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12.5" font-weight="600" fill="#cdd6f4">346</text>
+  <line x1="8" y1="153.5" x2="432" y2="153.5" stroke="#6c7086" stroke-width="1" stroke-opacity="0.32"/>
+  <text x="8.0" y="172.0" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12" fill="#a6adc8">issues</text>
+  <text x="432" y="172.0" text-anchor="end" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12.5" font-weight="600" fill="#cdd6f4">20</text>
+  <line x1="8" y1="183.5" x2="432" y2="183.5" stroke="#6c7086" stroke-width="1" stroke-opacity="0.32"/>
+  <text x="8.0" y="202.0" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12" fill="#a6adc8">public repos</text>
+  <text x="432" y="202.0" text-anchor="end" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12.5" font-weight="600" fill="#cdd6f4">53 (28 own)</text>
+
+  <!-- Right column: language bar & legend -->
+  <rect x="482.0" y="76.0" width="430.0" height="7.0" fill="#313244" fill-opacity="0.35"/>
+  <rect x="482.0" y="76.0" width="121.9" height="7.0" fill="#cdd6f4"/>
+  <rect x="605.9" y="76.0" width="82.2" height="7.0" fill="#74c7ec"/>
+  <rect x="690.1" y="76.0" width="62.8" height="7.0" fill="#a6e3a1"/>
+  <rect x="754.9" y="76.0" width="51.8" height="7.0" fill="#b4befe"/>
+  <rect x="808.7" y="76.0" width="32.3" height="7.0" fill="#f9e2af"/>
+  <rect x="842.9" y="76.0" width="20.5" height="7.0" fill="#6c7086"/>
+  <rect x="865.5" y="76.0" width="46.5" height="7.0" fill="#313244"/>
+  <rect x="482.0" y="109.5" width="7" height="7" fill="#cdd6f4"/>
+  <text x="496.0" y="118.0" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12" fill="#cdd6f4">TypeScript</text>
+  <text x="684.0" y="118.0" text-anchor="end" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12" fill="#a6adc8">29.2%</text>
+  <rect x="710.0" y="109.5" width="7" height="7" fill="#74c7ec"/>
+  <text x="724.0" y="118.0" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12" fill="#cdd6f4">Python</text>
+  <text x="912.0" y="118.0" text-anchor="end" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12" fill="#a6adc8">19.7%</text>
+  <line x1="482.0" y1="134.0" x2="684.0" y2="134.0" stroke="#6c7086" stroke-width="1" stroke-opacity="0.28"/>
+  <rect x="482.0" y="147.5" width="7" height="7" fill="#a6e3a1"/>
+  <text x="496.0" y="156.0" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12" fill="#cdd6f4">Rust</text>
+  <text x="684.0" y="156.0" text-anchor="end" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12" fill="#a6adc8">15.0%</text>
+  <line x1="710.0" y1="134.0" x2="912.0" y2="134.0" stroke="#6c7086" stroke-width="1" stroke-opacity="0.28"/>
+  <rect x="710.0" y="147.5" width="7" height="7" fill="#b4befe"/>
+  <text x="724.0" y="156.0" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12" fill="#cdd6f4">Vue</text>
+  <text x="912.0" y="156.0" text-anchor="end" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12" fill="#a6adc8">12.4%</text>
+  <line x1="482.0" y1="172.0" x2="684.0" y2="172.0" stroke="#6c7086" stroke-width="1" stroke-opacity="0.28"/>
+  <rect x="482.0" y="185.5" width="7" height="7" fill="#f9e2af"/>
+  <text x="496.0" y="194.0" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12" fill="#cdd6f4">Lua</text>
+  <text x="684.0" y="194.0" text-anchor="end" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12" fill="#a6adc8">7.7%</text>
+  <line x1="710.0" y1="172.0" x2="912.0" y2="172.0" stroke="#6c7086" stroke-width="1" stroke-opacity="0.28"/>
+  <rect x="710.0" y="185.5" width="7" height="7" fill="#6c7086"/>
+  <text x="724.0" y="194.0" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12" fill="#cdd6f4">JavaScript</text>
+  <text x="912.0" y="194.0" text-anchor="end" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="12" fill="#a6adc8">4.9%</text>
+
+  <!-- Academic three-line table: bottom heavy rule (2.5px) -->
+  <line x1="8" y1="226" x2="912" y2="226" stroke="#cdd6f4" stroke-width="2.5"/>
+  <text x="8" y="242" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="10.5" fill="#6c7086">source: github graphql api · refreshed daily via actions</text>
+  <text x="912" y="242" text-anchor="end" font-family="ui-monospace, 'Maple Mono NF CN', 'SFMono-Regular', Menlo, Consolas, Monaco, monospace" font-size="10.5" fill="#6c7086">followers: 18</text>
+</svg>
